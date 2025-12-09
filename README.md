@@ -1,5 +1,4 @@
-
-# 🧮 Collections
+# 🧮 Sérialisation
 ## Description
 Ce projet illustre deux approches de la sérialisation en Java :
 
