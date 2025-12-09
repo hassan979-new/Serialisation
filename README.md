@@ -96,9 +96,13 @@ Programme principal Main
 ## 🖥️ Example Execution
 
 ### Sérialisation et Désérialisation :
-
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/c54be7d3-808c-4cda-b345-11025b9addda" />
+#### les fichier serialisee :
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/aaf6ec9d-9fce-4397-a37d-013bb8f7d8ee" />
 ### Sérialisation Avancée avec Externalizable et Contrôle de Flux : 
-
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/4050b1cb-c13b-4eed-9d07-1fe9b350c29e" />
+#### les fichier serialisee :
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/69b4f7f4-06cd-497d-a478-c10a7007dcdc" />
 ## 💡 Concepts Practiced
 
 - Différence entre Serializable et Externalizable
